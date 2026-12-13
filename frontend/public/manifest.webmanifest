@@ -1,0 +1,13 @@
+{
+  "name": "Nexus",
+  "short_name": "Nexus",
+  "description": "Private, offline personal AI on this Mac.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0b10",
+  "theme_color": "#0a0b10",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "/nexus-icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}

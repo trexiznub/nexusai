@@ -1,0 +1,13 @@
+# Nexus backend — installed in backend/.venv (Python 3.12)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+numpy>=2.0
+pymupdf>=1.24
+python-docx>=1.1
+openpyxl>=3.1
+python-multipart>=0.0.9
+faster-whisper>=1.0
+mlx-whisper>=0.4 ; sys_platform == "darwin" and platform_machine == "arm64"
+kokoro-onnx>=0.4        # Kokoro text-to-speech
+parakeet-mlx>=0.5; sys_platform == 'darwin'

@@ -1,0 +1,23 @@
+# Dependencies and builds
+node_modules/
+frontend/dist/
+backend/.venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Your private data and downloaded models — never committed
+backend/nexus_memory.db*
+*.db
+*.db-*
+backend/documents/
+backend/logs/
+backend/models/
+*.log
+.env
+.nexus/
+
+# Misc
+_backup_v1/
+*.wav
+.DS_Store
